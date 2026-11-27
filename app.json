@@ -1,0 +1,33 @@
+{
+  "id": "openfamily",
+  "recipe": "openfamily-v1",
+  "version": "2.2.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-openfamily#readme",
+  "official": "https://openfamily.fr/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "OpenFamily",
+      "auth": "NexaFlow France and contributors",
+      "descript": "Coordinate family appointments, chores, shopping and meal plans on your NAS.",
+      "important": "Use port 19207 on a trusted network and create the family owner account on first launch.",
+      "release_note": "Initial TOS package for OpenFamily 2.2.0."
+    },
+    "zh-cn": {
+      "name": "OpenFamily",
+      "auth": "NexaFlow France 与贡献者",
+      "descript": "在 NAS 上协调家庭日程、家务、购物和用餐计划。",
+      "important": "请在可信网络使用 19207 端口，首次打开后创建家庭所有者账号。",
+      "release_note": "首次发布 OpenFamily 2.2.0 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "OpenFamily",
+      "auth": "NexaFlow France 與貢獻者",
+      "descript": "在 NAS 上協調家庭日程、家務、購物和用餐計劃。",
+      "important": "請於可信網絡使用 19207 連接埠，首次開啟後建立家庭擁有者帳戶。",
+      "release_note": "首次發佈 OpenFamily 2.2.0 的 TOS 安裝套件。"
+    }
+  }
+}
